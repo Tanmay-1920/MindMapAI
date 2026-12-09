@@ -1,6 +1,5 @@
 
 import { useState } from "react";
-
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
@@ -267,7 +266,7 @@ function StudyPanel({
               remarkPlugins={[remarkGfm, remarkMath]}
               rehypePlugins={[rehypeKatex]}
             >
-              {result.answer}
+              {result.answer.replace(/\\n/g, "\n")}
             </ReactMarkdown>
 
           </div>
