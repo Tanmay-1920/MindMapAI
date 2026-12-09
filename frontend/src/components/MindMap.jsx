@@ -52,7 +52,7 @@ const nodeTypes = {
 };
 
 
-function MindMap({ mindMapResult, documentPages })  {
+function MindMap({ mindMapResult, documentPages ,documentId})  {
 
   const [selectedNode, setSelectedNode] = useState(null);
 

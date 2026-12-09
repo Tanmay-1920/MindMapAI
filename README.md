@@ -199,3 +199,20 @@ MindMap AI was developed to explore how Generative AI can make academic learning
 The project combines full-stack development, AI integration, document processing and interactive data visualization.
 
 **Built with curiosity and a goal to make learning smarter.**
+
+## 📸 Application Preview
+
+### Dashboard
+![MindMap AI Dashboard](docs/screenshots/dashboard.png)
+
+### Interactive AI Mind Maps
+![Interactive Mind Maps](docs/screenshots/mindmap.png)
+
+### AI Exam Preparation
+![Exam Answer Generation](docs/screenshots/exam-answer.png)
+
+### AI Study Tutor
+![AI Study Tutor](docs/screenshots/study-tutor.png)
+
+### Document Management
+![Document Library](docs/screenshots/documents.png)
