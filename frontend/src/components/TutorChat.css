@@ -1,0 +1,531 @@
+
+.tutor-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  min-height: 680px;
+  color: #f1f1f8;
+}
+
+/* HEADER */
+
+.tutor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.tutor-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tutor-logo {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #c3a3ff;
+  background: #302345;
+  border: 1px solid #624990;
+  border-radius: 16px;
+}
+
+.tutor-eyebrow {
+  color: #b99aff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.tutor-title h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+  margin: 6px 0;
+}
+
+.tutor-title p {
+  color: #9698ad;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.tutor-clear-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 15px;
+  background: #1d1e30;
+  border: 1px solid #39364e;
+  border-radius: 8px;
+  color: #b9a0e8;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.tutor-clear-button:hover:not(:disabled) {
+  background: #33233f;
+  color: #e0caff;
+}
+
+.tutor-clear-button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+/* DOCUMENT SELECTOR */
+
+.tutor-document-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 20px;
+  border: 1px solid #33334b;
+  border-radius: 11px;
+  background: #171929;
+}
+
+.tutor-document-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #bd9bff;
+}
+
+.tutor-document-label div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tutor-document-label strong {
+  color: #eeeeF7;
+  font-size: 13px;
+}
+
+.tutor-document-label span {
+  color: #9295aa;
+  font-size: 10px;
+}
+
+.tutor-document-bar select {
+  width: min(440px, 55%);
+  min-width: 0;
+  padding: 12px;
+  color: #ded9ec;
+  background: #242239;
+  border: 1px solid #48405f;
+  border-radius: 8px;
+  outline: none;
+  font-size: 11px;
+}
+
+.tutor-document-bar select:focus {
+  border-color: #a17be5;
+}
+
+/* CHAT CONTAINER */
+
+.tutor-chat-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 390px;
+  max-height: 650px;
+  overflow-y: auto;
+  background: #131625;
+  border: 1px solid #303047;
+  border-radius: 13px;
+}
+
+/* WELCOME */
+
+.tutor-welcome,
+.tutor-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 25px;
+  min-height: 390px;
+}
+
+.tutor-welcome-icon,
+.tutor-empty-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border-radius: 19px;
+  background: #302345;
+  color: #c3a3ff;
+  margin-bottom: 20px;
+}
+
+.tutor-welcome h2,
+.tutor-empty h2 {
+  max-width: 550px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 23px;
+  margin: 13px 0 8px;
+}
+
+.tutor-welcome > p,
+.tutor-empty p {
+  color: #9295aa;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.tutor-suggestions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+  width: min(650px, 100%);
+  margin-top: 30px;
+}
+
+.tutor-suggestions button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #39334f;
+  border-radius: 9px;
+  background: #1c1d30;
+  color: #c0b4d8;
+  font-size: 11px;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.tutor-suggestions button:hover {
+  background: #302343;
+  border-color: #8060b7;
+  color: #e3d5ff;
+}
+
+.tutor-suggestions button svg {
+  flex-shrink: 0;
+  color: #b99aff;
+}
+
+/* MESSAGES */
+
+.tutor-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+  padding: 27px;
+}
+
+.tutor-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  width: 100%;
+}
+
+.tutor-avatar {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #302345;
+  color: #c3a3ff;
+}
+
+.tutor-message.user .tutor-avatar {
+  background: #20354d;
+  color: #86baff;
+}
+
+.tutor-message-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.tutor-message-label {
+  display: block;
+  color: #b99aff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 3px 0 11px;
+}
+
+.tutor-message.user .tutor-message-label {
+  color: #86baff;
+}
+
+.tutor-markdown {
+  color: #c8c9d8;
+  font-size: 13px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+
+.tutor-markdown h1,
+.tutor-markdown h2,
+.tutor-markdown h3 {
+  color: #f0eaff;
+  font-family: 'Outfit', sans-serif;
+  margin: 18px 0 10px;
+}
+
+.tutor-markdown h1 {
+  font-size: 22px;
+}
+
+.tutor-markdown h2 {
+  font-size: 19px;
+}
+
+.tutor-markdown h3 {
+  font-size: 16px;
+}
+
+.tutor-markdown strong {
+  color: #e1d2ff;
+}
+
+.tutor-markdown ul,
+.tutor-markdown ol {
+  padding-left: 23px;
+  margin: 10px 0;
+}
+
+.tutor-markdown li {
+  margin: 6px 0;
+}
+
+.tutor-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 17px 0;
+  font-size: 12px;
+}
+
+.tutor-markdown th,
+.tutor-markdown td {
+  border: 1px solid #39354c;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tutor-markdown th {
+  background: #302345;
+  color: #d5baff;
+}
+
+.tutor-markdown tr:nth-child(even) {
+  background: #1d1e30;
+}
+
+.tutor-markdown code {
+  background: #29243d;
+  color: #c7aaff;
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+
+/* KEY POINTS */
+
+.tutor-key-points {
+  margin-top: 18px;
+  padding: 16px 19px;
+  background: #211c34;
+  border: 1px solid #44365f;
+  border-radius: 10px;
+}
+
+.tutor-key-points strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c5a7ff;
+  font-size: 12px;
+}
+
+.tutor-key-points ul {
+  padding-left: 20px;
+  color: #c2bfd0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.tutor-key-points li {
+  margin-top: 6px;
+}
+
+/* REFERENCES */
+
+.tutor-references {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+  color: #a9a1bd;
+  font-size: 10px;
+}
+
+.tutor-references svg {
+  color: #b99aff;
+}
+
+.tutor-page-tag {
+  background: #302345;
+  color: #c8aaff;
+  padding: 5px 9px;
+  border-radius: 5px;
+}
+
+.tutor-confidence {
+  margin-top: 12px;
+  color: #81869e;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* THINKING */
+
+.tutor-thinking {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #b99aff;
+  font-size: 12px;
+}
+
+.tutor-thinking svg,
+.tutor-send-spinner {
+  animation: tutor-spin 1s linear infinite;
+}
+
+@keyframes tutor-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* INPUT */
+
+.tutor-input-area {
+  padding: 16px;
+  border: 1px solid #35334a;
+  border-radius: 12px;
+  background: #191b2c;
+}
+
+.tutor-input-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.tutor-input-wrapper textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: 50px;
+  max-height: 130px;
+  resize: vertical;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #eeeef7;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.tutor-input-wrapper textarea::placeholder {
+  color: #81839a;
+}
+
+.tutor-send-button {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #9869e5, #7045bd);
+  color: white;
+  cursor: pointer;
+}
+
+.tutor-send-button:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.tutor-send-button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.tutor-input-area > p {
+  color: #797d94;
+  font-size: 9px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* ERRORS */
+
+.tutor-error {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 15px;
+  border: 1px solid #844253;
+  border-radius: 8px;
+  background: #381e2a;
+  color: #ffb4c1;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .tutor-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tutor-document-bar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .tutor-document-bar select {
+    width: 100%;
+  }
+
+  .tutor-suggestions {
+    grid-template-columns: 1fr;
+  }
+
+  .tutor-messages {
+    padding: 17px;
+  }
+
+  .tutor-title h1 {
+    font-size: 22px;
+  }
+
+}

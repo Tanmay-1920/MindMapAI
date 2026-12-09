@@ -1,0 +1,273 @@
+
+.mindmap-workspace {
+  width: 100%;
+  color: #f1f1f8;
+}
+
+.mindmap-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid #35304f;
+  border-radius: 14px;
+  background: linear-gradient(110deg, #1d1932, #17182b);
+}
+
+.mindmap-eyebrow {
+  color: #b99aff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.mindmap-header h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.mindmap-header p {
+  color: #9698ad;
+  font-size: 12px;
+  line-height: 1.6;
+  max-width: 650px;
+}
+
+.mindmap-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 13px 20px;
+  border-radius: 11px;
+  background: #34244e;
+  color: #c7aaff;
+  flex-shrink: 0;
+}
+
+.mindmap-count strong {
+  font-size: 27px;
+}
+
+.mindmap-count span {
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.mindmap-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.mindmap-canvas {
+  height: 620px;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #302b47;
+  border-radius: 14px;
+  background: #101321;
+}
+
+.concept-node {
+  width: 190px;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid;
+  background: #191b2e;
+  color: #f1f1f8;
+  box-shadow: 0 8px 25px #0004;
+}
+
+.concept-node.root {
+  width: 240px;
+  background: linear-gradient(135deg, #392657, #27203f);
+  border-color: #a47ce9;
+}
+
+.concept-node.concept {
+  background: #1c2942;
+  border-color: #6099df;
+}
+
+.concept-node.subtopic {
+  background: #18332f;
+  border-color: #399e83;
+}
+
+.concept-node-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.concept-node-content strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.node-label {
+  color: #a99abb;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.node-caption {
+  color: #b8a9d3;
+  font-size: 9px;
+}
+
+.concept-details {
+  padding: 22px;
+  min-height: 180px;
+  border: 1px solid #302b47;
+  border-radius: 14px;
+  background: #151727;
+}
+
+.concept-details h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 19px;
+  margin: 12px 0;
+}
+
+.concept-details p {
+  color: #a1a3b6;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.source-pages {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 17px;
+}
+
+.source-pages strong {
+  width: 100%;
+  font-size: 11px;
+}
+
+.source-pages span {
+  background: #302345;
+  color: #c7aaff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+}
+
+.clear-selection {
+  margin-top: 17px;
+  padding: 8px 13px;
+  border: 1px solid #54436f;
+  border-radius: 7px;
+  background: transparent;
+  color: #c5a7ff;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.clear-selection:hover {
+  background: #29213b;
+}
+
+.details-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 140px;
+}
+
+.details-icon {
+  color: #b99aff;
+  font-size: 27px;
+}
+
+.details-placeholder h3 {
+  margin: 10px 0 3px;
+}
+
+.details-placeholder p {
+  max-width: 430px;
+}
+
+.mindmap-empty {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #a5a5b8;
+}
+
+.mindmap-empty h2 {
+  color: white;
+  font-family: 'Outfit', sans-serif;
+}
+
+.react-flow__controls {
+  border: 1px solid #39334f !important;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #1b1d30 !important;
+  border-bottom: 1px solid #39334f !important;
+  fill: #ddd !important;
+}
+
+.react-flow__minimap {
+  background: #171a2b !important;
+  border: 1px solid #39334f;
+  border-radius: 8px;
+}
+
+.react-flow__edge-path {
+  stroke: #9271d5;
+  stroke-width: 2;
+}
+
+.react-flow__handle {
+  background: #a98aff;
+  border: 1px solid #fff;
+  width: 8px;
+  height: 8px;
+}
+
+@media (max-width: 650px) {
+  .mindmap-header {
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .mindmap-header h2 {
+    font-size: 19px;
+  }
+
+  .mindmap-count {
+    padding: 10px;
+  }
+
+  .mindmap-canvas {
+    height: 480px;
+  }
+
+  .concept-node {
+    width: 155px;
+    padding: 11px;
+  }
+
+  .concept-node.root {
+    width: 200px;
+  }
+}
